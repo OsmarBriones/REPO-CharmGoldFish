@@ -11,6 +11,8 @@ Lucky Catch: while the Gold Fish is in your pocket, every valuable you are the f
 3. The Gold Fish loses as much value as the copy is worth. If the copy is worth as much as the fish or more, you still get the whole copy and the fish breaks.
 4. Take the valuable out of the pocket and the power stops.
 
+Not sure what it does? Hold the Gold Fish and a short description with the current chance appears at the bottom of the screen.
+
 ## Features
 
 - **Lucky Catch:** a 20% chance of a duplicate each time you are the first to find a valuable. Finds made by your teammates do not count.

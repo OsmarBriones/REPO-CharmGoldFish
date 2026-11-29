@@ -38,3 +38,8 @@ Keep `DebugMode = true` with `DuplicateChancePercent = 20`. `WearPercent = 0` ke
 - [ ] Host settings override the client's.
 
 Log patterns: `Charm registered`, `Lucky Catch`, `threw`, `Exception`.
+
+## Held description
+- [ ] Hold the Gold Fish: its name and the description appear at the bottom, readable, not covering the inventory slots, with no flicker; they fade when you let go.
+- [ ] Change `DuplicateChancePercent` on the host: the number shown follows.
+- [ ] CharmCore `ShowDescriptions = false`: nothing is shown.

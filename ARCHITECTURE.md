@@ -15,6 +15,10 @@ When the carrier is the first to discover a valuable, there is a `DuplicateChanc
 
 `Domain/LuckyCatchMath.cs` is game-free and unit tested (`LuckyCatchMathTests`).
 
+## Held description
+
+`GoldFishCharm.Description` returns `Domain/LuckyCatchText.Describe(chance, WearPercent)`; CharmCore shows it while the fish is held. Needs a CharmCore build that has `Charm.Description`.
+
 ## Settings
 | Key | Type | Range | Default | Meaning |
 |---|---|---|---|---|

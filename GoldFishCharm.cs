@@ -35,6 +35,8 @@ namespace CharmGoldFish
 		/// <summary>Chance of a copy for each first discovery (0 to 100).</summary>
 		internal CharmSetting DuplicateChancePercent { get; }
 
+		public override string? Description => LuckyCatchText.Describe(DuplicateChancePercent.Value, WearPercent);
+
 		/// <summary>Called on the machine of the local player right after they discovered <paramref name="valuable"/> for the first time.</summary>
 		internal void ReportDiscovery(ValuableObject valuable)
 		{
