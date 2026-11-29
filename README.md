@@ -28,7 +28,7 @@ Example with a Gold Fish worth $1,500:
 | $900 vase | $900 | $600 |
 | $10,000 statue | $10,000 | nothing, it breaks |
 
-Monster orbs and the money bag left over after an extraction are never duplicated. A Ruben Doll in your pockets works on the Gold Fish too, so the fish pays only part of the price.
+Monster orbs and the money bag left over after an extraction are never duplicated.
 
 ## Requirements
 - [BepInEx Pack for R.E.P.O.](https://thunderstore.io/c/repo/p/BepInEx/BepInExPack/)

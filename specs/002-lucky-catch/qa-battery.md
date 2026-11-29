@@ -29,7 +29,6 @@ Keep `DebugMode = true` with `DuplicateChancePercent = 20`. `WearPercent = 0` ke
 - [ ] `DuplicateChancePercent = 0`: never copies. Default 20: occasional copies.
 - [ ] `WearPercent = 50`: the fish pays half the copy's value. `0`: free copies.
 - [ ] Charm `Enabled = false`: nothing happens. CharmCore `Enabled = false`: nothing works.
-- [ ] With a Ruben Doll pocketed as well, the fish pays less and the doll pays too.
 
 ## Multiplayer (host and client)
 - [ ] Client carries the fish and finds a valuable: the copy appears for everyone with the same price, both see the flash and hear the sound, the fish's value drops on both machines.
