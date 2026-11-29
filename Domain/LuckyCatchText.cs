@@ -7,7 +7,7 @@ namespace CharmGoldFish.Domain
 	{
 		internal static string Describe(float chancePercent, float wearPercent)
 		{
-			string power = $"In your pocket: {Number(chancePercent)}% chance to duplicate valuables you find first.";
+			string power = $"{Number(chancePercent)}% chance to duplicate valuables you find first.";
 			if (wearPercent <= 0f)
 			{
 				return power;
