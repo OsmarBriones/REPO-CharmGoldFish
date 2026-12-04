@@ -4,12 +4,18 @@ Lucky Catch: while the Gold Fish is in your pocket, every valuable you are the f
 
 > **Everyone in the lobby must install this mod, together with Pockets and CharmCore.** The power changes what your own character can do and its state shows on your inventory slot, so friends without the mods would see an empty slot and be unable to use the pocket.
 
+## Preview
+
+![Gameplay Preview](https://raw.githubusercontent.com/OsmarBriones/REPO-CharmGoldFish/master/assets/preview.gif)
+
+*The captions, the pauses and the zoomed pictures are added to the recording to explain it; the game does not show them. The walking is fast-forwarded. It was recorded with the chance raised to about 50%; the default is 20%.*
+
 ## How to Use
 
 1. Find the **Gold Fish** valuable and store it in a free inventory slot with [Pockets](https://thunderstore.io/c/repo/p/OsmarBriones/Pockets/) (grab it, press the slot key).
 2. Explore. When **you** discover a valuable nobody had found yet (the moment its outline and price appear), there is a 20% chance that a second one just like it pops up next to it, with a flash and a sound.
 3. The Gold Fish loses as much value as the copy is worth. If the copy is worth as much as the fish or more, you still get the whole copy and the fish breaks.
-4. Take the valuable out of the pocket and the power stops.
+4. Take the Gold Fish out of the pocket and the power stops.
 
 Not sure what it does? Hold the Gold Fish and a short description with the current chance appears at the bottom of the screen.
 

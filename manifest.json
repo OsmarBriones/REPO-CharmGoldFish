@@ -2,7 +2,7 @@
     "name":  "CharmGoldFish",
     "version_number":  "1.0.0",
     "website_url":  "https://github.com/OsmarBriones/REPO-CharmGoldFish",
-    "description":  "Lucky Catch: valuables you find may be duplicated, and the Gold Fish pays the price. Needs Pockets and CharmCore. Everyone in the lobby needs it.",
+    "description":  "Lucky Catch: with a Gold Fish in your pocket, valuables you find first may be duplicated, and the fish pays their value. Needs Pockets and CharmCore. Everyone in the lobby needs it.",
     "dependencies":  [
                          "BepInEx-BepInExPack-5.4.2304",
                          "OsmarBriones-Pockets-1.0.1",
